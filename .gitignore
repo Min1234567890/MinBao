@@ -1,0 +1,32 @@
+# Model weight files (too large for GitHub, use Git LFS or download separately)
+*.pth
+*.onnx.data
+*.onnx
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+*.hdf5
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results (generated output)
+results_*/
